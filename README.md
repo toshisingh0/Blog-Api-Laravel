@@ -1,3 +1,4 @@
+
 # 📝 Laravel Blog REST API (CRUD + Sanctum Authentication)
 
 This is a simple and clean **Blog REST API** built using **Laravel** with full **CRUD operations** and **Sanctum authentication**.  
@@ -22,5 +23,4 @@ Users must be authenticated (Bearer Token) to create, update or delete blog post
 - **MySQL** (Database)
 - **Laravel Sanctum** (API Token Authentication)
 - **Postman / Thunder Client** (API Testing)
-
 
